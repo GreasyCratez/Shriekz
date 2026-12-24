@@ -1,0 +1,18 @@
+{
+  "id": "shriekz",
+  "name": "Shriekz",
+  "author": "GreasyCratez",
+  "repo": "GreasyCratez/Shriekz",
+  "kind": "effect",
+  "license": "MIT",
+  "summary": "An octave-up fuzz with three octave circuits, focus and balance controls, a second octave, compression ahead of the gain, clean low end, a gate and a circuit-bent BENT page. Stereo.",
+  "style": "distortion",
+  "tags": [
+    "fuzz",
+    "octave",
+    "pedal-style",
+    "circuit-bent"
+  ],
+  "min_os": "3.10.1",
+  "screenshot": "https://raw.githubusercontent.com/GreasyCratez/Shriekz/v0.1.0/docs/screenshots/shriekz.png"
+}

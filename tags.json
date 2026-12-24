@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "shriekz",
+  "kind": "effect",
+  "style": "distortion",
+  "family": "Drive",
+  "tags": ["fuzz", "octave", "pedal-style", "circuit-bent"],
+  "clap": [
+    "audio-effect",
+    "distortion",
+    "stereo"
+  ],
+  "vst3": "Fx|Distortion"
+}

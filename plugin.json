@@ -1,0 +1,47 @@
+{
+  "name": "Shriekz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Shrk",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "SHRIEKZ",
+  "knobs": [
+    {
+      "parameter": 2,
+      "label": "Boost"
+    },
+    {
+      "parameter": 4,
+      "label": "Focus"
+    },
+    {
+      "parameter": 1,
+      "label": "Volume"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 5,
+      "label": "Octave"
+    },
+    {
+      "parameter": 6,
+      "label": "Circuit"
+    },
+    {
+      "parameter": 9,
+      "label": "Blend"
+    }
+  ],
+  "file32": "VST/shriekz-arm32.so",
+  "file64": "VST/shriekz-arm64.so",
+  "description": "An octave-up fuzz modelled stage by stage: a transformer and germanium-diode rectifier, a clean phase-splitter ringer and a thick velvet fuzz on one switch, with Focus and Balance to make the octave speak, a second octave, pre-gain compression, clean low end and a circuit-bent BENT page. Stereo.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}
